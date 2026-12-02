@@ -108,3 +108,33 @@ https://github.com/majodev/google-webfonts-helper
        url('../fonts/raleway-v12-latin-600italic.ttf') format('truetype'), /* Safari, Android, iOS */
        url('../fonts/raleway-v12-latin-600italic.svg#Raleway') format('svg'); /* Legacy iOS */
 }
+
+/* Metric-adjusted fallback fonts to minimize layout shift during swap */
+@font-face {
+  font-family: 'Raleway Fallback';
+  src: local('Arial');
+  size-adjust: 107.13%;
+  ascent-override: 87.74%;
+  descent-override: 21.84%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Lato Fallback';
+  font-weight: 100 600;
+  src: local('Arial');
+  size-adjust: 100.49%;
+  ascent-override: 98.22%;
+  descent-override: 21.20%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Lato Fallback';
+  font-weight: 700 900;
+  src: local('Arial Bold'), local('Arial');
+  size-adjust: 96.62%;
+  ascent-override: 102.16%;
+  descent-override: 22.05%;
+  line-gap-override: 0%;
+}
